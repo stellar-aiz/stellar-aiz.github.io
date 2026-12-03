@@ -16,7 +16,8 @@ This is the Stellar AIz corporate website - a static site deployed to GitHub Pag
 
 ### Directory Structure
 - `/docs/index.html` - Top page (Japanese); `/docs/en/` mirrors every page in English
-- `/docs/pages/<name>/index.html` - Pages: services, doggies, record (track record), members, news, about (company), inquiry (+ `thanks.html`), privacy
+- `/docs/pages/<name>/index.html` - Pages: services, record (track record), members, news, about (company), inquiry (+ `thanks.html`), privacy
+- `/docs/pages/doggies/index.html` - Redirect stub to `/pages/services/`. The doggies product page and every mention of doggies / the AI harness are hidden for now (issue #12). To bring them back, restore the pages and wording from commit `86826ba` (the last commit before they were hidden); the doggies styles in `site.css` and the loop-diagram code in `site.js` were kept for that purpose
 - `/docs/pages/products/...` - Redirect stubs from the previous site's product pages to `/pages/services/`
 - `/docs/assets/css/site.css` - All styles (minified)
 - `/docs/assets/js/site.js` - Menu, filters, member modal, contact form, hero motion
